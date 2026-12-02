@@ -1,0 +1,45 @@
+Cisco Secure Client*
+Citrix*
+CrowdStrike*
+Dell*
+Intel Software Package*
+Intel(R)*
+Microsoft .NET*
+Microsoft Visual Basic*
+Microsoft Visual C++*
+Microsoft Visual Studio*
+Microsoft Windows Desktop Runtime*
+NVIDIA*
+Realtek*
+Security Update for*
+Thunderbolt*
+Update for Microsoft*
+Update for Windows*
+Microsoft Office*
+Microsoft Teams*
+Microsoft Update Health Tools*
+Office 16*
+Online Plug-in*
+OptaneDowngradeGuard*
+ViewPC_23*
+Webex*
+Windows Driver Package*
+indows Firewall Configuration Provider*
+Self-service Plug-in*
+Update for Skype*
+Recast Agent*
+MTOP Client*
+Microsoft Intune Management Extension*
+Microsoft InfoPath MUI*
+Local Administrator Password Solution*
+Google*
+Definition Update for Microsoft Office*
+deviceTRUST ICA*
+Configuration Manager Client*
+BarcodeFontsForBaldwin*
+7-Zip 26.06*
+64 Bit HP CIO*
+AppDataProtection*
+AppProtection*
+ISS_Drivers_x64*
+InstiClient*

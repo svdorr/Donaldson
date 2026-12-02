@@ -1,0 +1,72 @@
+*Definition Updates for Windows Defender and Forefront (FEP)
+*Production Workstations for Patching
+*Production Workstations Windows 10 Computers for Dell Patching
+.*
+All*
+PCs*
+Sites*
+Uninstall*
+Windows 10*
+{11D45235-19B0-4921-A161-E8723BCD048E}
+AMER Device - Retired Or Lease Return
+AMER Domain
+Autodesk Inventory Tool DISABLED
+BAL Office settings
+Baldwin (BAL) PCs
+Baseline - Turn Fast Startup Off (Fast Boot)
+BGInfo4.33 update
+Check for RestrictDriverInstallation =1 (Non Andmins Can Install Printers)
+Client Policies - Delivery Optimization - Boundary Group Off
+Client Policies - Delivery Optimization - Boundary Group On
+Client Policies - Software Center
+Client Version 5.00.9146.1009 Branch 2603
+Co-management Eligible Devices
+Company Portal INSTALLED
+Company Portal query Windows App
+Compliance Setting - Apply Windows 10 Enterprise Generic KMS Key
+Computers with CrowdStrike Falcon Windows Sensor
+Computers with Edge Chromium
+DCU Baseline Deployment
+DCU DCI Config settings deployment
+Delete SCCM Cache
+Dell BIOS disable wireless when docked
+Dell DCU Update - Mandatory Group 3
+Dell PC with Secure boot On
+Dell PC's
+Dell PC's
+Dell PC's that do not have DCUUpdate.log
+Detect LP on PCs
+Devices with Drivers - 32.0.101.8508
+Disable NetBIOS and LLMNR Script
+DisableIE11
+edge version
+Endpoint Protection Policies - All Windows Workstation or Professional Systems (Excludes XP)
+FIX Can't open Excel file attached within an Adobe PDF
+Fix ESSO X64 EN
+Google Chrome Update Reg Delete
+Intune - Auto Enrollment to Enable Co-Managment
+Java Exception.Sites update
+PC with wfica32.exe Citrix file
+Precision & Pro MAX PCs
+Project Pro On-line Compliant
+RBA - All Windows Workstation or Professional Systems Including Non Clients (Excludes PowerCore)
+RBA - All Windows Workstation or Professional Systems Including Non Clients (For Patching)
+REG Add for Defender setting
+Run Dell Command Update (DCU) Update All Except BIOS - Does Not Reboot
+SandBoxMode
+Set Wireless Adaptor Maximum Performance
+TSV Office 365 2016 reg add
+Update Office 365 from the Internet (For Conversion to Semi-Annual Channel)(Excludes Compliant Systems)
+Workstations in Hardened OU
+Workstations with LAPS Installed
+DSI Mobil Client 9.0
+ODBC ERP REPORTS - Instant Client
+ODBC PROD15 - Instant Client
+Oracle Instant Client 10.2
+Oracle MSCA GuiClient (PROD)
+Oracle updated icons
+X86 Office365 Installed
+Barcode Fonts - Baldwin ONLY
+ZeroDay for CVE*
+PDF24 Creator*
+
